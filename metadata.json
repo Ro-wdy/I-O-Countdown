@@ -1,0 +1,12 @@
+{
+  "name": "Google I/O 2026: The Agentic Shift",
+  "description": "An interactive, visually stunning countdown experience for Google I/O 2026, themed around the future of autonomous agentic software development.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "motion",
+    "canvas",
+    "interactivity"
+  ]
+}
